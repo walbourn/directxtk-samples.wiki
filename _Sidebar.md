@@ -7,6 +7,4 @@
 
 [DirectX Tool Kit](https://github.com/Microsoft/DirectXTK)
 
-[DirectXTex](https://github.com/Microsoft/DirectXTex)
-
 [DirectX SDK Samples](https://github.com/walbourn/directx-sdk-samples)
