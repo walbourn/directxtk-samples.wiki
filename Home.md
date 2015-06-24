@@ -31,3 +31,25 @@ The SimpleSample demo shows how to link to the DirectXTK library and demonstrate
 Versions also exist for the Xbox One XDK and Xbox One ADK
 
 [GDNP](https://developer.xboxlive.com/en-us/platform/development/education/Pages/Samples.aspx) (_login required_)
+
+# Version History
+
+January 25, 2013 - Initial release (Win32)
+
+January 29, 2013 - Initial release (Windows 8.0)
+
+February 8, 2013 - Initial release (Windows phone 8.0)
+
+February 28, 2014 - Initial release (Win32 DirectX Tool Kit)
+
+July 1, 2013 - Updated for July 2013 release of DirectXTK (Windows 8.1 initial release)
+
+October 28, 2013 - Updated for October 2013 release of DirectXTK
+
+February 28, 2014 - Update for the February 2014 release of DirectXTK
+
+March 6, 2014 - Updated for DirectXTK for Audio and February 2014 release of DirectXTK
+
+July 24, 2014 - Updated for July 2014 release of DirectXTK
+
+November 24, 2014 - Updated for November 2014 release of DirectXTK
