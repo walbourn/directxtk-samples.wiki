@@ -3,8 +3,6 @@
 This repo contains samples related for the [DirectX Tool Kit](https://github.com/Microsoft/DirectXTK)
 
 # Simple Sample
-This is a simple integration sample that demonstrates using _DirectX Tool Kit_ on various platforms.
-
 The SimpleSample demo shows how to link to the DirectXTK library and demonstrates the use of several DirectXTK components:
 * SpriteBatch is used to render a Windows logo 
 * SpriteFont and SpriteBatch are used to render text 
