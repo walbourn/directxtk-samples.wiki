@@ -27,6 +27,8 @@ The SimpleSample demo shows how to link to the DirectXTK library and demonstrate
 ## Windows phone 8
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Windows-80e6b591)
 
+## Windows phone 8.1
+
 ## Xbox One
 Versions also exist for the Xbox One XDK and Xbox One ADK
 
