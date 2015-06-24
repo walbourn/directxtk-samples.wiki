@@ -20,9 +20,9 @@ The SimpleSample demo shows how to link to the DirectXTK library and demonstrate
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Sample-a0b6de36)
 
 ## Windows Desktop
-[MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Win32-23db418a)  
-[MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-for-Audio-Simple-9d6a7da2)  
-[MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-for-Audio-Simple-928e0700)
+[MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Win32-23db418a) (no audio)  
+[MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-for-Audio-Simple-9d6a7da2) (Windows 8.x using XAudio 2.8)  
+[MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-for-Audio-Simple-928e0700) (DirectX SDK using XAudio 2.7)
 
 ## Windows phone 8
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Windows-80e6b591)
