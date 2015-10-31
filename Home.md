@@ -58,4 +58,4 @@ November 24, 2014 - Updated for November 2014 release of DirectXTK
 
 March 27, 2015 - Updated for March 2015 release of DirectXTK, added Windows phone 8.1 sample
 
-July 29, 2015 - Updated for July 2015 release of DirectXTK
+July 29, 2015 - Updated for July 2015 release of DirectXTK, added UWP sample
