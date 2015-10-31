@@ -13,6 +13,9 @@ The SimpleSample demo shows how to link to the DirectXTK library and demonstrate
 * Plays a looping sound and timed 'one-shot' audio 
 * Demonstrates a simple handling of audio device scenarios for _DirectX for Audio_
 
+## Windows 10
+This is the universal Windows app version of the SimpleSample for Windows 10.
+
 ## Windows 8.0
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Sample-608bc274)
 
