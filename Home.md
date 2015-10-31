@@ -4,6 +4,7 @@ This repo contains samples related for the [DirectX Tool Kit](https://github.com
 
 # Simple Sample
 The SimpleSample demo shows how to link to the DirectXTK library and demonstrates the use of several DirectXTK components:
+* SimpleMath wrapper for DirectXMath
 * SpriteBatch is used to render a Windows logo 
 * SpriteFont and SpriteBatch are used to render text 
 * GeometricPrimitive is used to render a teapot 
