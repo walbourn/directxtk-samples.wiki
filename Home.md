@@ -55,4 +55,4 @@ March 6, 2014 - Updated for DirectXTK for Audio and February 2014 release of Dir
 
 July 24, 2014 - Updated for July 2014 release of DirectXTK
 
-November 24, 2014 or later, see [releases](https://github.com/walbourn/directxtk-samples/releases)
+November 24, 2014 or later - See [releases](https://github.com/walbourn/directxtk-samples/releases)
