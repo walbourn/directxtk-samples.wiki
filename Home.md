@@ -55,8 +55,4 @@ March 6, 2014 - Updated for DirectXTK for Audio and February 2014 release of Dir
 
 July 24, 2014 - Updated for July 2014 release of DirectXTK
 
-November 24, 2014 - Updated for November 2014 release of DirectXTK, dropped Windows Store 8.0 sample
-
-March 27, 2015 - Updated for March 2015 release of DirectXTK, added Windows phone 8.1 sample
-
-July 29, 2015 - Updated for July 2015 release of DirectXTK, added UWP sample
+November 24, 2014 or later, see [releases](https://github.com/walbourn/directxtk-samples/releases)
