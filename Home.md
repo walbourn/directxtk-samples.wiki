@@ -16,9 +16,6 @@ The SimpleSample demo shows how to link to the DirectXTK library and demonstrate
 ## Windows 10
 This is the universal Windows app version of the SimpleSample for Windows 10.
 
-## Windows 8.0
-[MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Sample-608bc274)
-
 ## Windows 8.1
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Sample-a0b6de36)
 
