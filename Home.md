@@ -17,6 +17,10 @@ The SimpleSample demo shows how to link to the DirectXTK library and demonstrate
 ## Windows 10
 This is the universal Windows app version of the SimpleSample for Windows 10.
 
+* ``SimpleSampleWindows10`` is the Direct3D 11 simple sample
+* ``SimpleSampleWindows10_XAML`` is a DirectX+XAML simple sample
+* ``SimpleSampleWindows10DX12`` is the Direct3D 12 simple sample
+
 ## Windows 8.1
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Sample-a0b6de36)
 
@@ -24,9 +28,6 @@ This is the universal Windows app version of the SimpleSample for Windows 10.
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Win32-23db418a) (no audio)  
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-for-Audio-Simple-9d6a7da2) (Windows 8.x using XAudio 2.8)  
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-for-Audio-Simple-928e0700) (DirectX SDK using XAudio 2.7)
-
-## Windows phone 8
-[MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Windows-80e6b591)
 
 ## Windows phone 8.1
 
