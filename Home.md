@@ -22,14 +22,22 @@ This is the universal Windows app version of the SimpleSample for Windows 10.
 * ``SimpleSampleWindows10DX12`` is the Direct3D 12 simple sample
 
 ## Windows 8.1
+``SimpleSampleWindows81`` is the Windows 8.1 Store simple sample.
+
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Sample-a0b6de36)
 
 ## Windows Desktop
+
+* ``SimpleSampleWin32`` is the Direct3D 11 simple sample
+* ``SimpleSampleWin32DX12`` is the Direct3D 12 simple sample
+
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-Simple-Win32-23db418a) (no audio)  
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-for-Audio-Simple-9d6a7da2) (Windows 8.x using XAudio 2.8)  
 [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXTK-for-Audio-Simple-928e0700) (DirectX SDK using XAudio 2.7)
 
 ## Windows phone 8.1
+
+``SimpleSampleWindowsPhone81`` is the Windows Phone 8.1 simple sample.
 
 ## Xbox One
 Versions also exist for the Xbox One XDK and Xbox One ADK
