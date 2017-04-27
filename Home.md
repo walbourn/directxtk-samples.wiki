@@ -1,6 +1,6 @@
 # DirectX Tool Kit Samples
 
-This repo contains samples related for the [DirectX Tool Kit](https://github.com/Microsoft/DirectXTK)
+This repo contains samples related for the [DirectX Tool Kit for DirectX 11](https://github.com/Microsoft/DirectXTK) and [DirectX Tool Kit for DirectX 12](https://github.com/Microsoft/DirectXTK12)
 
 # Simple Sample
 The SimpleSample demo shows how to link to the DirectXTK library and demonstrates the use of several DirectXTK components:
