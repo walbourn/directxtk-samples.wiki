@@ -40,7 +40,7 @@ This is the universal Windows app version of the SimpleSample for Windows 10.
 ``SimpleSampleWindowsPhone81`` is the Windows Phone 8.1 simple sample.
 
 ## Xbox One
-Versions also exist for the Xbox One XDK and Xbox One ADK
+Versions also exist for the Xbox One XDK
 
 [GDNP](https://developer.xboxlive.com/en-us/platform/development/education/Pages/Samples.aspx) (_login required_)
 
