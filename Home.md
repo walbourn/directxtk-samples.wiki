@@ -69,3 +69,17 @@ March 6, 2014 - Updated for DirectXTK for Audio and February 2014 release of Dir
 July 24, 2014 - Updated for July 2014 release of DirectXTK
 
 November 24, 2014 or later - See [releases](https://github.com/walbourn/directxtk-samples/releases)
+
+
+# Cleanup
+
+The UWP samples are all deployed for testing, and will remain on your system until they are uninstalled. To remove them, you can use the following PowerShell script:
+
+```
+$dxtksimple = @(
+"7cb51bab-3b6e-4add-8458-90cdbec86024",
+"e3d88ade-aa5b-4784-bb84-5290369c8738",
+"e5328dea-cdde-4151-b1b7-42b0df404cd2"
+)
+$dxtksimple | % { Get-AppxPackage -Name $_ } | Remove-AppxPackage
+```
