@@ -70,7 +70,6 @@ July 24, 2014 - Updated for July 2014 release of DirectXTK
 
 November 24, 2014 or later - See [releases](https://github.com/walbourn/directxtk-samples/releases)
 
-
 # Cleanup
 
 The UWP samples are all deployed for testing, and will remain on your system until they are uninstalled. To remove them, you can use the following PowerShell script:
