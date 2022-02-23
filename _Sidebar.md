@@ -1,6 +1,6 @@
 # For Development
+* Visual Studio 2022
 * Visual Studio 2019
-* Visual Studio 2017
 
 # Related Projects
 
