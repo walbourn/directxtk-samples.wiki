@@ -32,9 +32,7 @@ This is the universal Windows app version of the SimpleSample for Windows 10.
 
 
 ## Xbox One
-Versions also exist for the Xbox One XDK
-
-[GDNP](https://developer.xboxlive.com/en-us/platform/development/education/Pages/Samples.aspx) (_login required_)
+Versions also exist for the Xbox One XDK [DX11](https://github.com/microsoft/Xbox-ATG-Samples/tree/master/XDKSamples/IntroGraphics/DirectXTKSimpleSample) | [DX12](https://github.com/microsoft/Xbox-ATG-Samples/tree/master/XDKSamples/IntroGraphics/DirectXTKSimpleSample12)
 
 # Retired
 
